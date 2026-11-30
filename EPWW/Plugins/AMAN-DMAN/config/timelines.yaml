@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=./timelines.schema.yaml
+
+timelines:
+  EPWA:
+    defaults:
+      defaultArrivalLabelLayoutId: "epwaArr"
+      defaultDepartureLabelLayoutId: "epwaDep"
+    runwayBased:
+    - timelineTitle: "WA33"
+      timelineId: "5d664fe3-f8c0-5869-bd9c-c809219328c3"
+      left: []
+      right:
+      - "33"
+    - timelineTitle: "WA11"
+      timelineId: "93bc6943-3410-5b76-a008-7c81cad3a96e"
+      left: []
+      right:
+      - "11"
+    - timelineTitle: "WA29"
+      timelineId: "bb4a17c8-29c6-5345-8195-0905d6e4c688"
+      left: []
+      right:
+      - "29"
+    - timelineTitle: "WA15"
+      timelineId: "9088d751-e76a-5f52-bfc7-740a3be86965"
+      left: []
+      right:
+      - "15"
+    - timelineTitle: "WA ALL"
+      timelineId: "f987ad78-a201-540c-81a1-13a536c0161b"
+      left: []
+      right:
+      - "11"
+      - "15"
+      - "29"
+      - "33"
+    feederFixBased:
+    - timelineTitle: "SORIX / BIMPA"
+      timelineId: "7e6b3b27-eb71-59d2-a1b7-70aedfbedddb"
+      left:
+      - "SORIX"
+      right:
+      - "BIMPA"
+    - timelineTitle: "AGAVA / LOGDA"
+      timelineId: "d8905e8f-34c6-561b-aa5a-7c251939a322"
+      left:
+      - "AGAVA"
+      right:
+      - "LOGDA"
+    - timelineTitle: "LIMVI / NEPOX"
+      timelineId: "dc5d1311-8fa3-500f-8bea-264aad6f90e5"
+      left:
+      - "LIMVI"
+      right:
+      - "NEPOX"
