@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=./settings.schema.yaml
+
+arrivalLabelLayouts:
+  epwaArr:
+    - {src: assignedRunway, w: 4}
+    - {src: assignedStar, w: 6, maxLen: 5}
+    - {src: callSign, w: 8}
+    - {src: aircraftType, w: 5}
+    - {src: wakeCategory, w: 2}
+    - {src: timeToLoseOrGain, w: 4, align: right}
+    - {src: distanceBehindPreceding, w: 5, align: right}
+
+  osloArr:
+    - {src: assignedRunway, w: 4}
+    - {src: assignedStar, w: 4, maxLen: 3}
+    - {src: callSign, w: 8}
+    - {src: aircraftType, w: 5}
+    - {src: wakeCategory, w: 2}
+    - {src: timeToLoseOrGain, w: 4, align: right}
+    - {src: distanceBehindPreceding, w: 5, align: right}
+
+  simpleLayout:
+    - {src: assignedRunway, w: 4}
+    - {src: callSign, w: 8}
+
+departureLabelLayouts:
+  epwaDep:
+    - {src: assignedRunway, w: 4}
+    - {src: callSign, w: 8}
+    - {src: aircraftType, w: 5}
+
+  osloDep:
+    - {src: assignedRunway, w: 4}
+    - {src: callSign, w: 8}
+    - {src: aircraftType, w: 5}
+
+connectionConfig:
+  atcClient:
+    host: "localhost"
+    port: 12345
+  masterSlaveApi:
+    host: "https://aman-dman-api.fly.dev"
+
+theme: "JTattoo"
+
+planningSettings:
+  useGroundspeedOnDirectRouting: true
